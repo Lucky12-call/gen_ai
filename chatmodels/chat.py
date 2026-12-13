@@ -30,3 +30,5 @@
 
 # res = chat_model.invoke("explain computer in 20 words")
 # print(res)
+
+
